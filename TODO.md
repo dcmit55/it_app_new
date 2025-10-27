@@ -1,0 +1,6 @@
+-   [x] Update app/Models/Asset.php: Add 'pemilik' to fillable array.
+-   Update app/Http/Controllers/AssetController.php: Import User, modify create/edit/store/update methods.
+-   Update resources/views/assets/create.blade.php: Fix pemilik select.
+-   Update resources/views/assets/edit.blade.php: Add pemilik select.
+-   Run migrations if needed.
+-   Test forms.
